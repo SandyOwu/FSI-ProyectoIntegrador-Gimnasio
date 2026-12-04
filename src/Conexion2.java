@@ -75,13 +75,17 @@ public class Conexion2 {
 
                 if (valor == null) {
                     cs.setNull(indiceJdbc, Types.NULL);
-                } else if (valor instanceof byte[] bytes) {
+                } else if (valor instanceof byte[]) {
+                    byte[] bytes = (byte[]) valor;
                     cs.setBytes(indiceJdbc, bytes);
-                } else if (valor instanceof InputStream stream) {
+                } else if (valor instanceof InputStream) {
+                    InputStream stream = (InputStream) valor;
                     cs.setBinaryStream(indiceJdbc, stream);
-                } else if (valor instanceof LocalDate fecha) {
+                } else if (valor instanceof LocalDate) {
+                    LocalDate fecha = (LocalDate) valor;
                     cs.setDate(indiceJdbc, java.sql.Date.valueOf(fecha));
-                } else if (valor instanceof LocalDateTime fechaHora) {
+                } else if (valor instanceof LocalDateTime) {
+                    LocalDateTime fechaHora = (LocalDateTime) valor;
                     cs.setTimestamp(indiceJdbc, java.sql.Timestamp.valueOf(fechaHora));
                 } else {
                     cs.setObject(indiceJdbc, valor);
