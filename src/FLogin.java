@@ -18,6 +18,7 @@ public class FLogin extends javax.swing.JFrame {
         initComponents();
         setLocationRelativeTo(this);
         setIconImage(new ImageIcon(getClass().getResource("img/logo.jpg")).getImage());
+        
         if (cnx.conectar("localhost", "gimnasio", "root", "") == 1) {
             
         } else{
@@ -127,7 +128,12 @@ public class FLogin extends javax.swing.JFrame {
                 ac.setVisible(true);
             break;
             
-            
+            case "caja":
+                FPagos pa = new FPagos();
+                cnx.desconectar();
+                this.dispose();
+                pa.setVisible(true);
+            break;    
             
             
             
