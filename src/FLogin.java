@@ -135,7 +135,12 @@ public class FLogin extends javax.swing.JFrame {
                 pa.setVisible(true);
             break;    
             
-            
+            case "recepcion":
+                FSocios so = new FSocios();
+                cnx.desconectar();
+                this.dispose();;
+                so.setVisible(true);
+            break;    
             
             case "":    
                 JOptionPane.showMessageDialog(this, "Credenciales incorrectas");

@@ -1,0 +1,163 @@
+<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<jasperReport name="Reporte_Pagos" language="java" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e792edea-6a5e-4427-b8d8-e21b5e3b58a7">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="DataAdapter1.jrdax"/>
+	<query language="SQL"><![CDATA[SELECT *
+FROM historial_pagos
+GROUP BY id_pago]]></query>
+	<field name="id_pago" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_pago"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_pago"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pagos"/>
+	</field>
+	<field name="socio" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="socio"/>
+		<property name="com.jaspersoft.studio.field.label" value="socio"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="socios"/>
+	</field>
+	<field name="concepto" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="concepto"/>
+		<property name="com.jaspersoft.studio.field.label" value="concepto"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="conceptos_cobro"/>
+	</field>
+	<field name="cantidad" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="cantidad"/>
+		<property name="com.jaspersoft.studio.field.label" value="cantidad"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="detalle_pago"/>
+	</field>
+	<field name="montototal" class="java.lang.Float">
+		<property name="com.jaspersoft.studio.field.name" value="montototal"/>
+		<property name="com.jaspersoft.studio.field.label" value="montototal"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pagos"/>
+	</field>
+	<field name="metodo_pago" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="metodo_pago"/>
+		<property name="com.jaspersoft.studio.field.label" value="metodo_pago"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="metodos_pago"/>
+	</field>
+	<field name="comision" class="java.lang.Float">
+		<property name="com.jaspersoft.studio.field.name" value="comision"/>
+		<property name="com.jaspersoft.studio.field.label" value="comision"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="metodos_pago"/>
+	</field>
+	<field name="monto_neto" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="monto_neto"/>
+		<property name="com.jaspersoft.studio.field.label" value="monto_neto"/>
+	</field>
+	<field name="fechapago" class="java.sql.Timestamp">
+		<property name="com.jaspersoft.studio.field.name" value="fechapago"/>
+		<property name="com.jaspersoft.studio.field.label" value="fechapago"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pagos"/>
+	</field>
+	<field name="comprobante" class="byte[]">
+		<property name="com.jaspersoft.studio.field.name" value="comprobante"/>
+		<property name="com.jaspersoft.studio.field.label" value="comprobante"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pagos"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="65" splitType="Stretch">
+		<element kind="staticText" uuid="21e61fde-c306-44d8-a6fe-481dbd7918a0" mode="Opaque" x="200" y="15" width="158" height="30" forecolor="#FFFFFF" backcolor="#2249AB" fontSize="18.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[TelGimnasio]]></text>
+			<box leftPadding="0"/>
+		</element>
+		<element kind="image" uuid="01094f1e-ad7d-46ff-b97b-c4b2b42e948e" x="58" y="0" width="82" height="61" linkType="None" linkTarget="Self">
+			<expression><![CDATA["C:/Users/sandy/Documents/FSistInfo/FSI-ProyectoIntegrador/src/img/logo.jpg"]]></expression>
+		</element>
+	</title>
+	<pageHeader height="40" splitType="Stretch">
+		<element kind="staticText" uuid="9d3156d7-147e-4c5b-b14e-f59a58cc4c15" x="215" y="0" width="128" height="30" fontSize="14.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Reporte de pagos]]></text>
+			<box>
+				<pen lineWidth="0.75" lineColor="#B0D7FF"/>
+			</box>
+		</element>
+	</pageHeader>
+	<columnHeader height="46" splitType="Stretch">
+		<element kind="rectangle" uuid="d2bb8c0d-6389-428a-9e29-fddfe7ddc36d" mode="Opaque" x="-20" y="1" width="613" height="45" backcolor="#2249AB">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="staticText" uuid="c136cb2e-7e43-44b6-9516-6b045ccd3b98" x="-12" y="4" width="50" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[ID PAGO]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e13148be-23bb-4235-9146-78b1d5d77fb4"/>
+		</element>
+		<element kind="staticText" uuid="7c200e2d-56b2-4715-b613-0c56a192cb30" x="48" y="5" width="50" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[SOCIO]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b67fde46-3982-40e3-a971-2e35e66570ed"/>
+		</element>
+		<element kind="staticText" uuid="214f3d57-09d4-4211-bcbe-a75d35b97808" x="108" y="5" width="50" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[CON-  CEPTO]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="20e6ad0f-f385-4e09-b922-cf507c393487"/>
+		</element>
+		<element kind="staticText" uuid="cdccfa2d-d000-4387-8d52-359e62379e07" x="168" y="5" width="50" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[CANTI-  DAD]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="704464f9-4dfe-4232-8ea3-21ddccb76703"/>
+		</element>
+		<element kind="staticText" uuid="67906158-7eb1-474c-80bb-9c7f0d6b2ae6" x="228" y="5" width="50" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[COMI-  SIÓN]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="051e2380-e331-437c-95c1-a2104666d648"/>
+		</element>
+		<element kind="staticText" uuid="d7190003-ee51-491b-960c-84e5c37bb39c" x="286" y="4" width="62" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[MONTO TOTAL]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ad7ff66d-ff43-4a35-af1e-cb97cd1ba3e5"/>
+		</element>
+		<element kind="staticText" uuid="62a9df5f-6c5a-488d-9245-9cb916e58f77" x="358" y="4" width="71" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[MONTO NETO]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e516827b-7092-4c4f-b3df-e455a10bb417"/>
+		</element>
+		<element kind="staticText" uuid="685953ac-773a-467a-8330-ee8ce1847237" x="438" y="4" width="80" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[MÉTODO DE PAGO]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c20be2b0-5e75-4bc8-b129-0c57767390fd"/>
+		</element>
+		<element kind="staticText" uuid="89a7ab00-8fcf-48c3-8f6a-8227ce60eb7f" x="530" y="4" width="60" height="39" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[FECHA DE PAGO]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e4e80fb4-edf3-425e-9b65-f3f4500c291d"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="48" splitType="Stretch">
+			<element kind="rectangle" uuid="a22ec021-699b-474a-9a03-8bebc3bbe08c" positionType="Float" mode="Opaque" x="-20" y="0" width="613" height="48" backcolor="#B0D7FF">
+				<printWhenExpression><![CDATA[$V{REPORT_COUNT} %2 == 1]]></printWhenExpression>
+				<pen lineWidth="0.0"/>
+			</element>
+			<element kind="textField" uuid="7a3651c2-aad9-4fc7-a3b0-ae730acbb68a" x="-12" y="0" width="50" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{id_pago}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e13148be-23bb-4235-9146-78b1d5d77fb4"/>
+			</element>
+			<element kind="textField" uuid="3a538efb-c5ea-47ac-91c7-ee3a9dc70076" x="48" y="0" width="50" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{socio}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b67fde46-3982-40e3-a971-2e35e66570ed"/>
+			</element>
+			<element kind="textField" uuid="b1afffd9-f557-4e70-8857-36b6a4650ed9" x="108" y="0" width="50" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{concepto}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="20e6ad0f-f385-4e09-b922-cf507c393487"/>
+			</element>
+			<element kind="textField" uuid="86acbfd1-c0a4-442f-a6ca-8fe01a1168aa" x="168" y="0" width="50" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{cantidad}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="704464f9-4dfe-4232-8ea3-21ddccb76703"/>
+			</element>
+			<element kind="textField" uuid="2c283e98-7b66-45cc-9bb4-cb2fd0b52916" x="228" y="0" width="50" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{comision}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="051e2380-e331-437c-95c1-a2104666d648"/>
+			</element>
+			<element kind="textField" uuid="d6f2b6ca-e251-4030-ab03-1b3ec88844c0" x="286" y="0" width="62" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{montototal}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ad7ff66d-ff43-4a35-af1e-cb97cd1ba3e5"/>
+			</element>
+			<element kind="textField" uuid="3424baee-864c-404f-a58b-388a7105a37d" x="358" y="0" width="71" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{monto_neto}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e516827b-7092-4c4f-b3df-e455a10bb417"/>
+			</element>
+			<element kind="textField" uuid="649b2e1b-5954-491b-879f-6256bd8cf728" x="438" y="0" width="80" height="48" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{metodo_pago}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c20be2b0-5e75-4bc8-b129-0c57767390fd"/>
+			</element>
+			<element kind="textField" uuid="0f64673a-a951-4040-9c01-5149e632dbfb" x="528" y="-1" width="60" height="49" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{fechapago}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e4e80fb4-edf3-425e-9b65-f3f4500c291d"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="80" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
