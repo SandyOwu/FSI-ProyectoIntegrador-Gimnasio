@@ -16,7 +16,7 @@ public class FSocios extends javax.swing.JFrame {
         setIconImage(new ImageIcon(getClass().getResource("img/logo.jpg")).getImage());
 
         // 2. Conexión a tu base de datos exactamente como se llama en phpMyAdmin: "gimnasio (2)"
-        if (cnx.conectar("localhost", "gimnasio (2)", "root", "") == 1) {
+        if (cnx.conectar("localhost", "gimnasiocompleto", "root", "") == 1) {
             // 3. Son 6 columnas en la consulta, así que van 6 anchos de columna para tu JTable 'TSocios'
             cnx.entablar(sqlSocios, TSocios, 40, 100, 180, 100, 170, 80);
         } else {

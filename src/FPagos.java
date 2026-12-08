@@ -28,7 +28,7 @@ public class FPagos extends javax.swing.JFrame {
         setLocationRelativeTo(this);
         setIconImage(new ImageIcon(getClass().getResource("img/logo.jpg")).getImage());
 
-        if (cnx.conectar("localhost", "gimnasio", "root", "") == 1) {
+        if (cnx.conectar("localhost", "gimnasiocompleto", "root", "") == 1) {
             cnx.entablar(historial, THistorial);
 
         } else {

@@ -49,7 +49,7 @@ public class Facceso extends javax.swing.JFrame {
         initComponents();
         setLocationRelativeTo(this);
 
-        if (cnx.conectar("localhost", "gimnasio2", "root", "") == 1) {
+        if (cnx.conectar("localhost", "gimnasiocompleto", "root", "") == 1) {
             cnx.entablar(sql, mostrar, 40, 90, 170, 130, 75, 75, 80, 130, 100);
 
         } else {
